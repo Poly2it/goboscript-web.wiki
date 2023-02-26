@@ -1,0 +1,1 @@
+goboscript is a text-based language intended to transpile 1:1 to Scratch blocks.
